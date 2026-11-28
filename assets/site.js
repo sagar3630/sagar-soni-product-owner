@@ -170,24 +170,44 @@
   dlg.addEventListener('close', function(){ if(last) last.focus(); });
 })();
 
-/* Calls I made: filter by project (without JS every card shows) */
+/* You make the call: step through decisions, pick, then reveal (without JS every call shows with its answer) */
 (function(){
-  var grid = document.getElementById('dgrid');
-  var tabs = document.querySelectorAll('.dtab');
-  if(!grid || !tabs.length) return;
-  var cards = grid.querySelectorAll('.dcard');
-  function show(f){
-    grid.classList.add('filtered');
-    cards.forEach(function(c){
-      var on = f === 'featured' ? c.hasAttribute('data-f') : c.getAttribute('data-p') === f;
-      c.hidden = !on;
-      c.classList.remove('in');
-      if(on){ void c.offsetWidth; c.classList.add('in'); }
+  var box = document.getElementById('mc');
+  if(!box) return;
+  var items = box.querySelectorAll('.mc-item'), dotsWrap = box.querySelector('.mc-dots');
+  var nEl = box.querySelector('.mc-n'), next = box.querySelector('.mc-next'), prev = box.querySelector('.mc-prev');
+  var cur = 0, dots = [];
+  items.forEach(function(it, i){
+    var d = document.createElement('button');
+    d.type = 'button'; d.className = 'mc-dot'; d.style.setProperty('--c', getComputedStyle(it).getPropertyValue('--c'));
+    d.setAttribute('aria-label', 'Call ' + (i + 1));
+    d.addEventListener('click', function(){ go(i); });
+    dotsWrap.appendChild(d); dots.push(d);
+    var opts = it.querySelectorAll('.mc-opt'), verdict = it.querySelector('.mc-verdict');
+    opts.forEach(function(o){
+      o.addEventListener('click', function(){
+        if(it.classList.contains('mc-done')) return;
+        var right = o.hasAttribute('data-right');
+        o.classList.add('picked');
+        opts.forEach(function(x){ x.disabled = true; if(x.hasAttribute('data-right')) x.classList.add('is-right'); });
+        verdict.textContent = right ? '✓ Same call as me.' : '↺ I went the other way. Here’s why.';
+        verdict.className = 'mc-verdict ' + (right ? 'match' : 'miss');
+        it.classList.add('mc-done');
+        next.focus({preventScroll:true});
+      });
     });
-    tabs.forEach(function(t){ t.setAttribute('aria-pressed', String(t.getAttribute('data-filter') === f)); });
+  });
+  function go(i){
+    cur = (i + items.length) % items.length;
+    items.forEach(function(it, j){ it.classList.toggle('on', j === cur); });
+    dots.forEach(function(d, j){ d.setAttribute('aria-current', String(j === cur)); if(j === cur) d.classList.add('seen'); });
+    nEl.textContent = cur + 1;
+    prev.disabled = cur === 0;
+    next.firstChild.textContent = cur === items.length - 1 ? 'Start again' : 'Next call';
   }
-  tabs.forEach(function(t){ t.addEventListener('click', function(){ show(t.getAttribute('data-filter')); }); });
-  show('featured');
+  next.addEventListener('click', function(){ go(cur + 1); });
+  prev.addEventListener('click', function(){ go(cur - 1); });
+  go(0);
 })();
 
 /* How it works: draw the flow when it scrolls into view */

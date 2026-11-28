@@ -221,141 +221,161 @@
     <div class="dec-head">
       <div>
         <p class="label"><span class="grad-d">Decisions</span></p>
-        <h2 id="dec-h">Calls I made</h2>
+        <h2 id="dec-h">You make the call</h2>
       </div>
-      <p class="dec-sub">16 product decisions from five products. Each one links to its context, the decision and why.</p>
+      <p class="dec-sub">Real situations from products I’ve run. Pick what you’d do, then see the call I made and why.</p>
     </div>
-    <div class="dtabs" role="group" aria-label="Filter calls by project"><button type="button" class="dtab" data-filter="featured" aria-pressed="true">Featured <span>8</span></button><button type="button" class="dtab" data-filter="loveya-catering" aria-pressed="false" style="--c:var(--lyc);--soft:var(--lyc-soft)"><i aria-hidden="true"></i>Love Ya Catering <span>4</span></button><button type="button" class="dtab" data-filter="thousand-greens" aria-pressed="false" style="--c:var(--tg);--soft:var(--tg-soft)"><i aria-hidden="true"></i>Thousand Greens <span>4</span></button><button type="button" class="dtab" data-filter="divya-santan" aria-pressed="false" style="--c:var(--ds);--soft:var(--ds-soft)"><i aria-hidden="true"></i>Divya Santan <span>5</span></button><button type="button" class="dtab" data-filter="taxvero" aria-pressed="false" style="--c:var(--tv);--soft:var(--tv-soft)"><i aria-hidden="true"></i>TaxVero <span>2</span></button><button type="button" class="dtab" data-filter="engagekart" aria-pressed="false" style="--c:var(--ek);--soft:var(--ek-soft)"><i aria-hidden="true"></i>EngageKart <span>1</span></button></div>
-    <ul class="dgrid" id="dgrid">
-      <li class="dcard" data-p="loveya-catering" style="--c:var(--lyc);--soft:var(--lyc-soft)">
-        <a href="work/loveya-catering.html#count-money-from-our-own-records">
-          <span class="dc-proj"><i aria-hidden="true"></i>Love Ya Catering</span>
-          <span class="dc-title">Count money from our own records, not Google</span>
-          <span class="dc-dec"><b>Decision</b>Use Google Analytics only to count website visits. Take order and sales numbers from our own database.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
+    <div class="mc" id="mc">
+      <div class="mc-bar"><p class="mc-count" aria-live="polite"><span class="mc-n">1</span> / 8</p><div class="mc-dots" role="group" aria-label="Jump to a call"></div></div>
+      <ol class="mc-list">
+      <li class="mc-item" id="call-1" style="--c:var(--lyc)">
+        <div class="mc-ask">
+          <p class="mc-proj"><i aria-hidden="true"></i>Love Ya Catering</p>
+          <p class="mc-sit">The first tracking plan logged almost every tap in all three apps: 129 events. Another team had to build it.</p>
+          <p class="mc-q">What would you do?</p>
+          <div class="mc-opts"><button type="button" class="mc-opt">Build all 129. More data is always useful.</button><button type="button" class="mc-opt" data-right>Launch with only the events that answer real questions.</button></div>
+        </div>
+        <div class="mc-ans">
+          <div class="mc-wait" aria-hidden="true"><span>?</span>Pick one to see my call</div>
+          <div class="mc-call">
+            <p class="mc-verdict" aria-live="polite"></p>
+            <p class="mc-k">My call</p>
+            <p class="mc-stat">129 <span>→</span> 53</p><p class="mc-dec">Launch with 53 events. Move 55 to later and drop 21 we didn’t need.</p>
+            <p class="mc-why"><b>Why it worked</b>A short list gets built correctly, and every launch number comes from one clear source.</p>
+            <a class="mc-more" href="work/loveya-catering.html#track-53-things-at-launch">Full context<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
       </li>
-      <li class="dcard" data-p="loveya-catering" style="--c:var(--lyc);--soft:var(--lyc-soft)">
-        <a href="work/loveya-catering.html#let-each-restaurant-set">
-          <span class="dc-proj"><i aria-hidden="true"></i>Love Ya Catering</span>
-          <span class="dc-title">Let each restaurant set its own time and distance limits</span>
-          <span class="dc-dec"><b>Decision</b>Each restaurant sets how long it has to accept an order and how far it delivers. Admin can change it if needed.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
+      <li class="mc-item" id="call-2" style="--c:var(--tg)">
+        <div class="mc-ask">
+          <p class="mc-proj"><i aria-hidden="true"></i>Thousand Greens</p>
+          <p class="mc-sit">A chart showed fewer active clubs. It looked like a crisis.</p>
+          <p class="mc-q">What would you do?</p>
+          <div class="mc-opts"><button type="button" class="mc-opt" data-right>Check the full history before doing anything.</button><button type="button" class="mc-opt">Start a push to win those clubs back now.</button></div>
+        </div>
+        <div class="mc-ans">
+          <div class="mc-wait" aria-hidden="true"><span>?</span>Pick one to see my call</div>
+          <div class="mc-call">
+            <p class="mc-verdict" aria-live="polite"></p>
+            <p class="mc-k">My call</p>
+            <p class="mc-dec">Checked the full history. The dip came every winter in colder places, and overall the number was growing.</p>
+            <p class="mc-why"><b>Why it worked</b>The team didn’t chase a problem that wasn’t real, and focused on the one that was: members at popular clubs not hosting.</p>
+            <a class="mc-more" href="work/thousand-greens.html#compare-with-last-year-not-last">Full context<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
       </li>
-      <li class="dcard" data-p="loveya-catering" data-f="1" style="--c:var(--lyc);--soft:var(--lyc-soft)">
-        <a href="work/loveya-catering.html#fix-what-blocks-the-launch-first">
-          <span class="dc-proj"><i aria-hidden="true"></i>Love Ya Catering</span>
-          <span class="dc-title">Fix what blocks the launch first</span>
-          <span class="dc-dec"><b>Decision</b>Put it all in one list, write each item clearly, and rank it: fix before launch, fix next sprint, or fix later.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
+      <li class="mc-item" id="call-3" style="--c:var(--ds)">
+        <div class="mc-ask">
+          <p class="mc-proj"><i aria-hidden="true"></i>Divya Santan</p>
+          <p class="mc-sit">46 questions were waiting on the client. Any one of them could hold up the build.</p>
+          <p class="mc-q">What would you do?</p>
+          <div class="mc-opts"><button type="button" class="mc-opt">Pause those parts until the client answers.</button><button type="button" class="mc-opt" data-right>Send all 46 with a suggested answer, and build with it unless they say no.</button></div>
+        </div>
+        <div class="mc-ans">
+          <div class="mc-wait" aria-hidden="true"><span>?</span>Pick one to see my call</div>
+          <div class="mc-call">
+            <p class="mc-verdict" aria-live="polite"></p>
+            <p class="mc-k">My call</p>
+            <p class="mc-stat">44 <span>/</span> 46</p><p class="mc-dec">Sent them as one list, each with our suggested answer. The client accepted 44 unchanged.</p>
+            <p class="mc-why"><b>Why it worked</b>The team kept building, and the client only had to reply where they disagreed.</p>
+            <a class="mc-more" href="work/divya-santan.html#suggest-an-answer-to-every-open">Full context<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
       </li>
-      <li class="dcard" data-p="loveya-catering" data-f="1" style="--c:var(--lyc);--soft:var(--lyc-soft)">
-        <a href="work/loveya-catering.html#track-53-things-at-launch">
-          <span class="dc-proj"><i aria-hidden="true"></i>Love Ya Catering</span>
-          <span class="dc-title">Track 53 things at launch, not 129</span>
-          <span class="dc-dec"><b>Decision</b>Launch with the 53 events that answer real questions. Move 55 to later and drop 21 we didn't need.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
+      <li class="mc-item" id="call-4" style="--c:var(--tg)">
+        <div class="mc-ask">
+          <p class="mc-proj"><i aria-hidden="true"></i>Thousand Greens</p>
+          <p class="mc-sit">New members were giving up after sending play requests that nobody answered.</p>
+          <p class="mc-q">What would you do?</p>
+          <div class="mc-opts"><button type="button" class="mc-opt" data-right>Show members each club’s chance of a yes before they ask.</button><button type="button" class="mc-opt">Remind clubs to reply faster.</button></div>
+        </div>
+        <div class="mc-ans">
+          <div class="mc-wait" aria-hidden="true"><span>?</span>Pick one to see my call</div>
+          <div class="mc-call">
+            <p class="mc-verdict" aria-live="polite"></p>
+            <p class="mc-k">My call</p>
+            <p class="mc-stat">High · Med · Low</p><p class="mc-dec">Show every club as a High, Medium or Low chance of a yes, and point new members to High and Medium clubs first.</p>
+            <p class="mc-why"><b>Why it worked</b>An early yes keeps a new member, and we already had the data to predict it.</p>
+            <a class="mc-more" href="work/thousand-greens.html#show-new-members-their-chances">Full context<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
       </li>
-      <li class="dcard" data-p="thousand-greens" data-f="1" style="--c:var(--tg);--soft:var(--tg-soft)">
-        <a href="work/thousand-greens.html#show-new-members-their-chances">
-          <span class="dc-proj"><i aria-hidden="true"></i>Thousand Greens</span>
-          <span class="dc-title">Show new members their chances before they ask</span>
-          <span class="dc-dec"><b>Decision</b>Show each club as a High, Medium or Low chance of a yes, and point new members to High and Medium clubs until they've played a few games.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
+      <li class="mc-item" id="call-5" style="--c:var(--lyc)">
+        <div class="mc-ask">
+          <p class="mc-proj"><i aria-hidden="true"></i>Love Ya Catering</p>
+          <p class="mc-sit">Feedback was pouring in from the client, our own reviews and restaurant testing, all at once.</p>
+          <p class="mc-q">What would you do?</p>
+          <div class="mc-opts"><button type="button" class="mc-opt">Work through it in the order it arrives.</button><button type="button" class="mc-opt" data-right>Put it in one list and rank it: before launch, next sprint, or later.</button></div>
+        </div>
+        <div class="mc-ans">
+          <div class="mc-wait" aria-hidden="true"><span>?</span>Pick one to see my call</div>
+          <div class="mc-call">
+            <p class="mc-verdict" aria-live="polite"></p>
+            <p class="mc-k">My call</p>
+            <p class="mc-dec">One list, each item written clearly and ranked: fix before launch, fix next sprint, or fix later.</p>
+            <p class="mc-why"><b>Why it worked</b>Everyone knew what had to be fixed before launch and what could wait.</p>
+            <a class="mc-more" href="work/loveya-catering.html#fix-what-blocks-the-launch-first">Full context<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
       </li>
-      <li class="dcard" data-p="thousand-greens" data-f="1" style="--c:var(--tg);--soft:var(--tg-soft)">
-        <a href="work/thousand-greens.html#compare-with-last-year-not-last">
-          <span class="dc-proj"><i aria-hidden="true"></i>Thousand Greens</span>
-          <span class="dc-title">Compare with last year, not last month</span>
-          <span class="dc-dec"><b>Decision</b>Check the full history first. The dip happened every winter in colder places, and overall the number was growing.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
+      <li class="mc-item" id="call-6" style="--c:var(--ds)">
+        <div class="mc-ask">
+          <p class="mc-proj"><i aria-hidden="true"></i>Divya Santan</p>
+          <p class="mc-sit">The prototype didn’t separate what a consultant earns from what a parent pays.</p>
+          <p class="mc-q">What would you do?</p>
+          <div class="mc-opts"><button type="button" class="mc-opt" data-right>Consultants enter their fee. Admin adds the platform’s share to set the price.</button><button type="button" class="mc-opt">Set one price. The platform takes a cut from it.</button></div>
+        </div>
+        <div class="mc-ans">
+          <div class="mc-wait" aria-hidden="true"><span>?</span>Pick one to see my call</div>
+          <div class="mc-call">
+            <p class="mc-verdict" aria-live="polite"></p>
+            <p class="mc-k">My call</p>
+            <p class="mc-dec">Consultants enter their fee when they join. Admin adds the platform’s share to set the price parents see. The fee is fixed once approved.</p>
+            <p class="mc-why"><b>Why it worked</b>Consultants always know what they’ll earn, and the business manages margins and discounts in one place.</p>
+            <a class="mc-more" href="work/divya-santan.html#consultants-set-their-fee-we-set">Full context<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
       </li>
-      <li class="dcard" data-p="thousand-greens" style="--c:var(--tg);--soft:var(--tg-soft)">
-        <a href="work/thousand-greens.html#check-each-feature-does-its-job">
-          <span class="dc-proj"><i aria-hidden="true"></i>Thousand Greens</span>
-          <span class="dc-title">Check each feature does its job, not just that it works</span>
-          <span class="dc-dec"><b>Decision</b>In every review, check what changed, the rule behind it, and whether the result is really happening for users.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
+      <li class="mc-item" id="call-7" style="--c:var(--tv)">
+        <div class="mc-ask">
+          <p class="mc-proj"><i aria-hidden="true"></i>TaxVero</p>
+          <p class="mc-sit">Bug reports from real users were arriving by email, mixed in with everything else.</p>
+          <p class="mc-q">What would you do?</p>
+          <div class="mc-opts"><button type="button" class="mc-opt">Reply and fix them as they come in.</button><button type="button" class="mc-opt" data-right>Log each one as a ticket with steps and urgency, and follow it to fixed.</button></div>
+        </div>
+        <div class="mc-ans">
+          <div class="mc-wait" aria-hidden="true"><span>?</span>Pick one to see my call</div>
+          <div class="mc-call">
+            <p class="mc-verdict" aria-live="polite"></p>
+            <p class="mc-k">My call</p>
+            <p class="mc-dec">Every user email became a ticket with the steps to repeat it and how urgent it is, followed until fixed.</p>
+            <p class="mc-why"><b>Why it worked</b>No user’s problem gets lost in the inbox, and the worst bugs get fixed first.</p>
+            <a class="mc-more" href="work/taxvero.html#turn-every-user-email">Full context<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
       </li>
-      <li class="dcard" data-p="thousand-greens" style="--c:var(--tg);--soft:var(--tg-soft)">
-        <a href="work/thousand-greens.html#give-referral-credit-however-the-friend">
-          <span class="dc-proj"><i aria-hidden="true"></i>Thousand Greens</span>
-          <span class="dc-title">Give referral credit however the friend joins</span>
-          <span class="dc-dec"><b>Decision</b>Match the friend's email when they sign up, and give back the credit members had already missed.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
+      <li class="mc-item" id="call-8" style="--c:var(--ek)">
+        <div class="mc-ask">
+          <p class="mc-proj"><i aria-hidden="true"></i>EngageKart</p>
+          <p class="mc-sit">Most competitors led with sending messages to many people at once.</p>
+          <p class="mc-q">What would you do?</p>
+          <div class="mc-opts"><button type="button" class="mc-opt">Match them: lead with mass messaging.</button><button type="button" class="mc-opt" data-right>Lead with a shared team inbox. Mass messages are just one feature.</button></div>
+        </div>
+        <div class="mc-ans">
+          <div class="mc-wait" aria-hidden="true"><span>?</span>Pick one to see my call</div>
+          <div class="mc-call">
+            <p class="mc-verdict" aria-live="polite"></p>
+            <p class="mc-k">My call</p>
+            <p class="mc-dec">Made the shared team inbox, with labels, assigning and quick replies, the heart of the product.</p>
+            <p class="mc-why"><b>Why it worked</b>Real conversations are where sales happen and customers get help. Mass messages alone can look like spam and get accounts blocked.</p>
+            <a class="mc-more" href="work/engagekart.html#build-around-the-shared-inbox">Full context<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
       </li>
-      <li class="dcard" data-p="divya-santan" data-f="1" style="--c:var(--ds);--soft:var(--ds-soft)">
-        <a href="work/divya-santan.html#consultants-set-their-fee-we-set">
-          <span class="dc-proj"><i aria-hidden="true"></i>Divya Santan</span>
-          <span class="dc-title">Consultants set their fee, we set the price</span>
-          <span class="dc-dec"><b>Decision</b>Consultants enter their fee when they join. Admin adds the platform's share to set the price parents see. The fee is fixed once approved.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </li>
-      <li class="dcard" data-p="divya-santan" style="--c:var(--ds);--soft:var(--ds-soft)">
-        <a href="work/divya-santan.html#let-parents-switch-consultants-midplan">
-          <span class="dc-proj"><i aria-hidden="true"></i>Divya Santan</span>
-          <span class="dc-title">Let parents switch consultants mid-plan</span>
-          <span class="dc-dec"><b>Decision</b>Parents can switch once per part of a plan, as long as a session is still unbooked. Admin sorts out any price difference.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </li>
-      <li class="dcard" data-p="divya-santan" style="--c:var(--ds);--soft:var(--ds-soft)">
-        <a href="work/divya-santan.html#let-people-reschedule-on-their">
-          <span class="dc-proj"><i aria-hidden="true"></i>Divya Santan</span>
-          <span class="dc-title">Let people reschedule on their own from day one</span>
-          <span class="dc-dec"><b>Decision</b>Add it for both parents and consultants, with clear rules on how much notice is needed.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </li>
-      <li class="dcard" data-p="divya-santan" data-f="1" style="--c:var(--ds);--soft:var(--ds-soft)">
-        <a href="work/divya-santan.html#suggest-an-answer-to-every-open">
-          <span class="dc-proj"><i aria-hidden="true"></i>Divya Santan</span>
-          <span class="dc-title">Suggest an answer to every open question</span>
-          <span class="dc-dec"><b>Decision</b>Send them all as one list, each with our suggested answer, and build with that answer unless the client says no.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </li>
-      <li class="dcard" data-p="divya-santan" style="--c:var(--ds);--soft:var(--ds-soft)">
-        <a href="work/divya-santan.html#write-the-spec-from-what-was">
-          <span class="dc-proj"><i aria-hidden="true"></i>Divya Santan</span>
-          <span class="dc-title">Write the spec from what was actually built</span>
-          <span class="dc-dec"><b>Decision</b>Write the spec from the real code, and copy each feature's details into its Jira ticket.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </li>
-      <li class="dcard" data-p="taxvero" data-f="1" style="--c:var(--tv);--soft:var(--tv-soft)">
-        <a href="work/taxvero.html#turn-every-user-email">
-          <span class="dc-proj"><i aria-hidden="true"></i>TaxVero</span>
-          <span class="dc-title">Turn every user email into a ticket</span>
-          <span class="dc-dec"><b>Decision</b>Log each one as a ticket with the steps to repeat it and how urgent it is, and follow it until it's fixed.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </li>
-      <li class="dcard" data-p="taxvero" style="--c:var(--tv);--soft:var(--tv-soft)">
-        <a href="work/taxvero.html#list-the-tricky-cases-up-front">
-          <span class="dc-proj"><i aria-hidden="true"></i>TaxVero</span>
-          <span class="dc-title">List the tricky cases up front</span>
-          <span class="dc-dec"><b>Decision</b>Every story lists its tricky cases as part of its checks, so testers and developers agree on what done means.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </li>
-      <li class="dcard" data-p="engagekart" data-f="1" style="--c:var(--ek);--soft:var(--ek-soft)">
-        <a href="work/engagekart.html#build-around-the-shared-inbox">
-          <span class="dc-proj"><i aria-hidden="true"></i>EngageKart</span>
-          <span class="dc-title">Build around the shared inbox, not mass messages</span>
-          <span class="dc-dec"><b>Decision</b>Make the shared team inbox, with labels, assigning and quick replies, the heart of the product. Mass messages are just one feature.</span>
-          <span class="read">Context and why<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-      </li>
-    </ul>
+      </ol>
+      <div class="mc-nav"><button type="button" class="mc-prev" aria-label="Previous call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" class="mc-next">Next call<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+    </div>
+    <p class="mc-all">16 calls in total. More in each case study: <a href="work/loveya-catering.html#calls" style="--c:var(--lyc)"><i aria-hidden="true"></i>Love Ya Catering</a> <a href="work/thousand-greens.html#calls" style="--c:var(--tg)"><i aria-hidden="true"></i>Thousand Greens</a> <a href="work/divya-santan.html#calls" style="--c:var(--ds)"><i aria-hidden="true"></i>Divya Santan</a> <a href="work/taxvero.html#calls" style="--c:var(--tv)"><i aria-hidden="true"></i>TaxVero</a> <a href="work/engagekart.html#calls" style="--c:var(--ek)"><i aria-hidden="true"></i>EngageKart</a></p>
   </div>
 </section>
 
@@ -454,7 +474,7 @@
         </li>
         <li class="job">
           <h4>Nablasol</h4>
-          <p class="job-role">Business Analyst / Product Owner</p>
+          <p class="job-role">Business Analyst - I</p>
           <p class="when">Apr 2025 to Jul 2025</p>
           <ul><li>Managed the backlog, Agile ceremonies and work breakdown for a 12-member team, reaching 90% sprint goal completion over 4+ release cycles.</li><li>Ran user discovery workshops, UAT and competitive analysis to keep the roadmap tied to business strategy.</li><li>Turned real users' bug reports into prioritised tickets and worked each one with developers to a confirmed fix.</li></ul>
         </li>
